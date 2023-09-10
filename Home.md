@@ -1,6 +1,6 @@
 # Name of the software 
 
-## [concept](#concept)
+## [concept](Concept)
 
 ## [Task 1](#task-1)
 
