@@ -1,6 +1,6 @@
 # Name of the software 
 
-## [concept](concept)
+## [concept](#concept)
 
 ## [Task 1](#task-1)
 
@@ -8,3 +8,4 @@
 
 ## [Reference](#reference)
   
+For more information, [contact us](mailto:s444003518@st.uqu.edu.sa)
