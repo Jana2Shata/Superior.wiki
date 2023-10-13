@@ -1,4 +1,5 @@
-(Here goes the summary)
+### Summary:
+As a new user of the Superior app, you will have to log in to you account, this will give you access to the app features.
 
 ### What do you need first?
 - An active account in Umm Al-Qura University.
@@ -10,3 +11,5 @@
 1. Go to the **Login** page.
 2. Enter your **username** in the specified field.
 3. Enter your **password** in the specified field.
+
+### Example:
