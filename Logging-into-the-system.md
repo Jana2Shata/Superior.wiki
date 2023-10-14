@@ -1,7 +1,7 @@
 ---
 As a new user of the **Superior** website, you will have to log into your account. This page will give you directions on how to do this.
 
-Not what you are lookin for? See the full [table of contents]()
+Not what you are looking for? See the full [**table of contents**](What-can-you-find-here?).
 
 ## What do you need first?
 - An active account in **Umm Al-Qura University**.
