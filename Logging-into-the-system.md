@@ -1,6 +1,8 @@
 ---
 As a new user of the **Superior** website, you will have to log into your account. This page will give you directions on how to do this.
 
+Not what you are lookin for? See the full [table of contents]()
+
 ## What do you need first?
 - An active account in **Umm Al-Qura University**.
 ## Steps:
@@ -16,6 +18,7 @@ As a new user of the **Superior** website, you will have to log into your accoun
 
 **Having troubles logging in? See our [Common Problems](Common-Problems) page.**
 
+
 ## Example:
 <div align= "center">
 <img src ="https://github.com/Jana2Shata/Superior/blob/main/ExampleOfLogIn.jpeg" width = "700">
@@ -23,3 +26,6 @@ As a new user of the **Superior** website, you will have to log into your accoun
 
 ## Results:
 After you log in successfully, you will have access to the features and services provided by the website.
+
+
+### [Back to main](Superior)
