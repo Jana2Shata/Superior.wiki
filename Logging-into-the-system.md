@@ -14,6 +14,8 @@ As a new user of the Superior app, you will have to log into your account. This 
 4. Click **enter**.
 5. Now you have full access to yor account.
 
+**Having troubles logging in? See our [Common Problems](Common-Problems) page.**
+
 ## Example:
 <div align= "center">
 <img src ="https://github.com/Jana2Shata/Superior/blob/main/ExampleOfLogIn.jpeg" width = "700">
