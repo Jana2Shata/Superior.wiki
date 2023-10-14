@@ -1,16 +1,16 @@
 ---
-As a new user of the Superior app, you will have to log into your account. This page will give you directions on how to do this.
+As a new user of the **Superior** website, you will have to log into your account. This page will give you directions on how to do this.
 
 ## What do you need first?
-- An active account in Umm Al-Qura University.
+- An active account in **Umm Al-Qura University**.
 ## Steps:
 <div align="center">
    <img src="https://github.com/Jana2Shata/Superior/blob/main/20231014_000428_0003.png" width="600">
 </div>
 
 1. Go to the **Login** page.
-2. Enter your **username** in the specified field.
-3. Enter your **password** in the specified field.
+2. Enter your **username** in the specified field. This is the same username in your **Umm Al-Qura** account.
+3. Enter your **password** in the specified field. This is the same paasword in your **Umm Al-Qura** account.
 4. Click **enter**.
 5. Now you have full access to yor account.
 
@@ -22,4 +22,4 @@ As a new user of the Superior app, you will have to log into your account. This 
 </div>
 
 ## Results:
-After the user has logged in successfully, they will have access to the features provided by the app.
+After you log in successfully, you will have access to the features and services provided by the website.
