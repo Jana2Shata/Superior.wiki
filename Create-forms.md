@@ -1,23 +1,23 @@
 ---
-In the formssection, you are able to create and send forms for students to register in. This page will give you directions on how to do this.
+In the forms section, you are able to create and send forms for students to register in. This page will give you directions on how to do this.
 
 Not what you are looking for? See the full [**table of contents**](What-can-you-find-here?).
 
 ## What do you need first?
 - An active account in **Umm Al-Qura University**.
-- 
+- Logging into the system
 ## Steps:
 <div align="center">
-   <img src="https://github.com/Jana2Shata/Superior/blob/main/20231014_000428_0003.png" width="600">
+   <img src="https://github.com/Jana2Shata/Superior/blob/main/Colorful%20Illustrative%20Summer%20Travel%20Infographic%20Poster.png" width="600">
 </div>
 
-1. Go to the **Login** page.
-2. Enter your **username** in the specified field. This is the same username in your **Umm Al-Qura** account.
-3. Enter your **password** in the specified field. This is the same paasword in your **Umm Al-Qura** account.
-4. Click **enter**.
-5. Now you have full access to yor account.
+1. Open **Creat forms** page.
+2. Choose type of form
+3. Fill out the form with your information.
+4. Uppload approval sheet if you choose a journey.
+5. Click **send** to share this form to students.
 
-**Having troubles logging in? See our [Common Problems](Common-Problems) page.**
+**Having troubles create form? See our [Common Problems](Common-Problems) page.**
 
 
 ## Example:
