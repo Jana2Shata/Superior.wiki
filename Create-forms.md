@@ -22,11 +22,11 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
 
 ## Example:
 <div align= "center">
-<img src ="https://github.com/Jana2Shata/Superior/blob/main/photo_2023-10-16_21-52-44.jpg" width = "700">
+<img src ="https://github.com/Jana2Shata/Superior/blob/main/Screenshot%202023-10-16%20231832.png" width = "700">
 </div>
 
 ## Results:
-After you log in successfully, you will have access to the features and services provided by the website.
+After you create a form , you will have a form can youe share for student.
 
 
 ### [Back to main](Superior)
