@@ -22,7 +22,7 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
 
 ## Example:
 <div align= "center">
-<img src ="https://github.com/Jana2Shata/Superior/blob/main/InterfaceExample.jpeg" width = "700">
+<img src ="https://github.com/Jana2Shata/Superior/blob/main/photo_2023-10-16_21-52-44.jpg" width = "700">
 </div>
 
 ## Results:
