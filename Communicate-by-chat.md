@@ -13,7 +13,7 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
 
 1. Enter **communication** page.
 2. Open the **Chat** box.
-3. Choose the recipient you want to communicate with, this recipient it could be a student or supervisors
+3. Choose the recipient you want to communicate with, this recipient it could be a student or supervisors.
 4. Write the message you want to send it .
 5. Click **send** to send your message to recipient .
 6. Wait for response
@@ -23,11 +23,11 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
 
 ## Example:
 <div align= "center">
-<img src ="https://github.com/Jana2Shata/Superior/blob/main/Screenshot%202023-10-18%20000813.png" width = "700">
+<img src ="https://github.com/Jana2Shata/Superior/blob/main/Screenshot%202023-10-18%20013136.png" width = "700">
 </div>
 
 ## Results:
-After you create a form ,a form will be created and sent to the students.
+After you follow the steps ,will the student and supervisors communicate well together.
 
 
 ### [Back to main](Superior)
