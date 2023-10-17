@@ -16,6 +16,7 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
 3. Choose the recipient you want to communicate with, this recipient it could be a student or supervisors
 4. Write the message you want to send it .
 5. Click **send** to send your message to recipient .
+6. Wait for response
 
 **Having troubles create form? See our [Common Problems](Common-Problems) page.**
 
