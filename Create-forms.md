@@ -1,5 +1,5 @@
 ---
-In the forms section, you are able to create and send forms for students to register in. This page will give you directions on how to do this.
+In the **Creat forms page** , you are able to create and send forms for students to register in. This page will give you directions on how to do this.
 
 Not what you are looking for? See the full [**table of contents**](What-can-you-find-here?).
 
@@ -12,8 +12,8 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
 </div>
 
 1. Open **Creat forms** page.
-2. Choose type of form
-3. Fill out the form with your information.
+2. Choose type of form.choose if this is a course or journey or others.
+3. Fill out the form with your information.this information is name of your course ,description ,name of the presenter, date of the course and, name of the classroom
 4. Uppload approval sheet if you choose a journey.
 5. Click **send** to share this form to students.
 
@@ -26,7 +26,7 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
 </div>
 
 ## Results:
-After you create a form , you will have a form can youe share for student.
+After you create a form ,a form will be created and sent to the students.
 
 
 ### [Back to main](Superior)
