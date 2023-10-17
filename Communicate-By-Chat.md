@@ -1,5 +1,5 @@
 ---
-In the **Communicate By Chat**page ,chat enables you to communicate with other people. This page will give you directions on how to do this.
+In the **Communicate By Chat** page ,chat enables you to communicate with other people. This page will give you directions on how to do this.
 
 Not what you are looking for? See the full [**table of contents**](What-can-you-find-here?).
 
@@ -8,7 +8,7 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
 - Logging into the system
 ## Steps:
 <div align="center">
-   <img src="https://github.com/Jana2Shata/Superior/blob/main/Colorful%20Illustrative%20Summer%20Travel%20Infographic%20Poster.png" width="600">
+   <img src="https://github.com/Jana2Shata/Superior/blob/main/Colorful%20Illustrative%20Summer%20Travel%20Infographic%20Poster%20(1).png" width="600">
 </div>
 
 1. Open **Creat forms** page.
