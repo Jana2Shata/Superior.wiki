@@ -1,7 +1,7 @@
 ---
-In the **Creat forms page** , you are able to create and send forms for students to register in. This page will give you directions on how to do this.
+In the **Creat Forms** page , you are able to create and send forms for students to register in. This page will give you directions on how to do this.
 
-Not what you are looking for? See the full [**table of contents**](What-can-you-find-here?).
+> Not what you are looking for? See the full [**table of contents**](What-can-you-find-here?).
 
 ## What do you need first?
 - An active account in **Umm Al-Qura University**.
@@ -11,13 +11,18 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
    <img src="https://github.com/Jana2Shata/Superior/blob/main/Colorful%20Illustrative%20Summer%20Travel%20Infographic%20Poster.png" width="600">
 </div>
 
-1. Open **Creat forms** page.
-2. Choose type of form.choose if this is a course or journey or others.
-3. Fill out the form with your information.this information is name of your course ,description ,name of the presenter, date of the course and, name of the classroom
-4. Uppload approval sheet if you choose a journey.
-5. Click **send** to share this form to students.
+1. Open **Creat Forms** page.
+2. Choose the type of the form. It can be a **course**, **journey**, or another type.
+3. Fill out the following information:
+   - The name of the course.
+   - A description about the course.
+   - The name of the course presenter.
+   - The  date of the course.
+   - The name or number of the classroom.
+4. For **journy** forms, uppload the **approval sheet**.
+5. Click **Send** to share this form with the students.
 
-**Having troubles create form? See our [Common Problems](Common-Problems) page.**
+> Having troubles creating a form? See our [**Common Problems**](Common-Problems) page.
 
 
 ## Example:
@@ -26,7 +31,7 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
 </div>
 
 ## Results:
-After you create a form ,a form will be created and sent to the students.
+After you finish  all the steps, a form will be created and sent to the students.
 
-
+---
 ### [Back to main](Superior)
