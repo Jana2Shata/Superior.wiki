@@ -11,11 +11,11 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
    <img src="https://github.com/Jana2Shata/Superior/blob/main/Colorful%20Illustrative%20Summer%20Travel%20Infographic%20Poster%20(1).png" width="600">
 </div>
 
-1. Open **Creat forms** page.
-2. Choose type of form.choose if this is a course or journey or others.
-3. Fill out the form with your information.this information is name of your course ,description ,name of the presenter, date of the course and, name of the classroom
-4. Uppload approval sheet if you choose a journey.
-5. Click **send** to share this form to students.
+1. Enter **communication** page.
+2. Open the **Chat** box.
+3. Choose the recipient you want to communicate with, this recipient it could be a student or supervisors
+4. Write the message you want to send it .
+5. Click **send** to send your message to recipient .
 
 **Having troubles create form? See our [Common Problems](Common-Problems) page.**
 
