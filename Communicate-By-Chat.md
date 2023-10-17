@@ -1,5 +1,5 @@
 ---
-In the **Creat forms page** , you are able to create and send forms for students to register in. This page will give you directions on how to do this.
+In the **Communicate By Chat**page ,chat enables you to communicate with other people. This page will give you directions on how to do this.
 
 Not what you are looking for? See the full [**table of contents**](What-can-you-find-here?).
 
