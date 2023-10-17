@@ -1,7 +1,7 @@
 ---
-In the **Communicate By Chat** page ,chat enables you to communicate with other people. This page will give you directions on how to do this.
+**Chat** enables you to communicate with other people from the **Superior Unit**. This page will give you directions on how to use the **Chat Box**.
 
-Not what you are looking for? See the full [**table of contents**](What-can-you-find-here?).
+Not what you are looking for? See the full [**Table of Contents**](Contents-at-a-Glance).
 
 ## What do you need first?
 - An active account in **Umm Al-Qura University**.
@@ -11,14 +11,14 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
    <img src="https://github.com/Jana2Shata/Superior/blob/main/Colorful%20Illustrative%20Summer%20Travel%20Infographic%20Poster%20(1).png" width="600">
 </div>
 
-1. Enter **communication** page.
+1. Enter the **Communication** page.
 2. Open the **Chat** box.
-3. Choose the recipient you want to communicate with, this recipient it could be a student or supervisors.
-4. Write the message you want to send it .
-5. Click **send** to send your message to recipient .
-6. Wait for response
+3. Choose the **recipient** you want to communicate with. This **recipient** could be a **student** or a **supervisors** from the **Superior Unit**.
+4. Write your message.
+5. Click **send** to send your message to the recipient .
+6. Wait for a response
 
-**Having troubles create form? See our [Common Problems](Common-Problems) page.**
+> Having troubles using the **Chat Box**? See our [**Common Problems**](Common-Problems) page.
 
 
 ## Example:
@@ -27,7 +27,7 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
 </div>
 
 ## Results:
-After you follow the steps ,will the student and supervisors communicate well together.
+After you follow the steps, you will be able to communicate with anyone from the **Superior Unit**.
 
-
-### [Back to main](Superior)
+---
+#### [Back to the Contents page](Contents-at-a-Glance)
