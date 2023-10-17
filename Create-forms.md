@@ -1,7 +1,7 @@
 ---
 In the **Creat Forms** page , you are able to create and send forms for students to register in. This page will give you directions on how to do this.
 
-> Not what you are looking for? See the full [**table of contents**](What-can-you-find-here?).
+> Not what you are looking for? See the full [**Table of Contents**](What-can-you-find-here?).
 
 ## What do you need first?
 - An active account in **Umm Al-Qura University**.
@@ -34,4 +34,4 @@ In the **Creat Forms** page , you are able to create and send forms for students
 After you finish  all the steps, a form will be created and sent to the students.
 
 ---
-### [Back to main](Superior)
+#### [Back to the Contents page](Contents-at-a-Glance)
