@@ -27,6 +27,11 @@ Yes, you can.
 ## Can I send a form to students and supervisors?
  No, only for students.
 
+## Can I create a group? 
+Yes, you can.
+
+
+
 
 
 
