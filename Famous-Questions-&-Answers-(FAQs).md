@@ -7,7 +7,7 @@ Yes.
 No, you cannot.
  
 ## What is the maximum limit for adding students to lists?
-Here is no maximum limit.
+There is no maximum limit.
  
 ## Do meetings have limited time periods?
  Meetings do not have limited time periods.
