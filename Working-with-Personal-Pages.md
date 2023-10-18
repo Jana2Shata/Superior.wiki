@@ -24,6 +24,9 @@ In the Personal Pages section, you are able to create and manage a personal page
 
 
 ## Example:
+<div align= "center">
+<img src ="https://github.com/Jana2Shata/Superior/blob/main/InterfaceExample.jpeg" width = "700">
+</div>
 
 
 
