@@ -8,4 +8,27 @@ In the **Post Advertisement** section, you are able to create and post advertise
 - Logging into the system.
 
 ## steps:
+<div align="center">
+   <img src="https://github.com/Jana2Shata/Superior/blob/main/PostAddInfographic.jpeg" width="600">
+</div>
+
+1. Open **Add Advertisement** page.
+2. Choose the type of the advertisement. 
+3. Insert a link of a form in the specified field if needed.
+4. Insert a photo by clicking on **Insert photo** if needed.
+5. Post advertisement. 
+
+> Having troubles creating a form? See our [**Common Problems**](Common-Problems) page.
+
+
+## Example: 
+
+
+
+## Results:
+After you post your advertisement successfully, it will soon be seen by students.
+
+
+---
+#### [Back to the Contents page](Contents-at-a-Glance)
 
