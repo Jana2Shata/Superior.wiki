@@ -5,3 +5,7 @@ In the Personal Pages section, you are able to create and manage a personal page
 
 ## What do you need first?
 - An active account in **Umm Al-Qura University**.
+## Steps:
+<div align="center">
+   <img src="https://github.com/Jana2Shata/Superior/blob/main/20231014_000428_0003.png" width="600">
+</div>
