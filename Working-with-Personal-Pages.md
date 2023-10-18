@@ -23,6 +23,9 @@ In the Personal Pages section, you are able to create and manage a personal page
 > Having troubles working with personal Pages? See our [**Troublesgooting Guide**](Troublesgooting-Guide) page.
 
 
+## Example:
+
+
 
 
 
