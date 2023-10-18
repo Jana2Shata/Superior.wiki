@@ -32,6 +32,10 @@ In the Personal Pages section, you are able to create and manage a personal page
 Your pages will be created or updated, and displayed students pages on screen.
 
 
+---
+#### [Back to the Contents page](Contents-at-a-Glance)
+
+
 
 
 
