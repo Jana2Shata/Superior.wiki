@@ -16,6 +16,8 @@ In the Personal Pages section, you are able to create and manage a personal page
 - Create page
 - Update page
 - View page
+3. post content after creating **Page**.
+
 
 
 
