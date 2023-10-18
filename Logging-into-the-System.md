@@ -1,7 +1,7 @@
 ---
 As a new user of the **Superior** website, you will have to log into your account. This page will give you directions on how to do this.
 
-Not what you are looking for? See the full [**table of contents**](What-can-you-find-here?).
+> Not what you are looking for? See the full [**Table of Contents**](What-can-you-find-here?).
 
 ## What do you need first?
 - An active account in **Umm Al-Qura University**.
@@ -16,7 +16,7 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
 4. Click **enter**.
 5. Now you have full access to yor account.
 
-**Having troubles logging in? See our [Common Problems](Common-Problems) page.**
+> Having troubles logging in? See our [**Troublesgooting Guide**](Troublesgooting-Guide) page.
 
 
 ## Example:
@@ -28,4 +28,5 @@ Not what you are looking for? See the full [**table of contents**](What-can-you-
 After you log in successfully, you will have access to the features and services provided by the website.
 
 
-### [Back to main](Superior)
+---
+#### [Back to the Contents page](Contents-at-a-Glance)
