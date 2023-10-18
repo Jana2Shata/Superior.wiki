@@ -1,7 +1,7 @@
 ---
 **Chat** enables you to communicate with other people from the **Superior Unit**. This page will give you directions on how to use the **Chat Box**.
 
-Not what you are looking for? See the full [**Table of Contents**](Contents-at-a-Glance).
+> Not what you are looking for? See the full [**Table of Contents**](Contents-at-a-Glance).
 
 ## What do you need first?
 - An active account in **Umm Al-Qura University**.
