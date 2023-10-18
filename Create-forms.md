@@ -1,5 +1,5 @@
 ---
-In the **Creat Forms** page , you are able to create and send forms for students to register in. This page will give you directions on how to do this.
+In the **Create Forms** page , you are able to create and send forms for students to register in. This page will give you directions on how to do this.
 
 > Not what you are looking for? See the full [**Table of Contents**](What-can-you-find-here?).
 
@@ -11,7 +11,7 @@ In the **Creat Forms** page , you are able to create and send forms for students
    <img src="https://github.com/Jana2Shata/Superior/blob/main/Colorful%20Illustrative%20Summer%20Travel%20Infographic%20Poster.png" width="600">
 </div>
 
-1. Open **Creat Forms** page.
+1. Open **Create Forms** page.
 2. Choose the type of the form. It can be a **course**, **journey**, or another type.
 3. Fill out the following information:
    - The name of the course.
@@ -19,7 +19,7 @@ In the **Creat Forms** page , you are able to create and send forms for students
    - The name of the course presenter.
    - The  date of the course.
    - The name or number of the classroom.
-4. For **journy** forms, uppload the **approval sheet**.
+4. For **journey** forms, upload the **approval sheet**.
 5. Click **Send** to share this form with the students.
 
 > Having troubles creating a form? See our [**Common Problems**](Common-Problems) page.
