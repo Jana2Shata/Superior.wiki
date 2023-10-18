@@ -1,4 +1,8 @@
 
 ## Do I have to be a student in Umm-Al-Qura university in order to log in?
-Yes
+Yes.
+
+
+## Can I create more than one account?
+No, you cannot.
  
