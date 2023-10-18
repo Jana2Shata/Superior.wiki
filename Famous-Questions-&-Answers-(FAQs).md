@@ -10,8 +10,11 @@ No, you cannot.
 Here is no maximum limit.
  
 ## Do meetings have limited time periods?
-
  Meetings do not have limited time periods.
+
+## Can I add images and videos in the summary? 
+Yes, you can.
+
 
 
 
