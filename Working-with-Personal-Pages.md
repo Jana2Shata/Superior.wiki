@@ -13,4 +13,8 @@ In the Personal Pages section, you are able to create and manage a personal page
 
 1. Go to the **Personal** page.
 2. Choose one of these procedures:
+- Create page
+- Update page
+- View page
+
 
