@@ -10,3 +10,5 @@ In the Personal Pages section, you are able to create and manage a personal page
 <div align="center">
    <img src="https://github.com/Jana2Shata/Superior/blob/main/WhatsApp%20Image%202023-10-18%20at%206.58.10%20AM%20(1).jpeg" width="600">
 </div>
+
+1-Go to the **Personal** page
