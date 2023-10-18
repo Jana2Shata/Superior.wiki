@@ -27,7 +27,7 @@
       2. [**Communicating by Chat**](Communicating-by-Chat)
       3. [**Working with Personal Pages**](Working-with-Personal-Pages)
    2. **Supervisors' Services:**
-      1. [**Working with Lists**](Working-with-Lists)
+      1. [**Working with Students Lists**](Working-with-Students-Lists)
       2. [**Creating Forms**](Creating-Forms)
       3. [**Posting Advertisments**](Posting-Advertisments)
       4. [**Managing Meetings**](Managing-Meetings)
