@@ -24,6 +24,11 @@ Yes, you can.
 ## Where do I get the approval sheet?
  You can get it from Deanship of Admission and Registration.
 
+## Can I send a form to students and supervisors?
+ No, only for students.
+
+
+
 
 
 
