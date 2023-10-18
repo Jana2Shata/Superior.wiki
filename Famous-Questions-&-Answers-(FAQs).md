@@ -21,6 +21,10 @@ Yes, you can.
 ##  Do published contents have to be academic only?
  Yes.
 
+## Where do I get the approval sheet?
+ You can get it from Deanship of Admission and Registration.
+
+
 
 
 
