@@ -12,3 +12,5 @@ In the Personal Pages section, you are able to create and manage a personal page
 </div>
 
 1. Go to the **Personal** page.
+2. Choose one of these procedures:
+
