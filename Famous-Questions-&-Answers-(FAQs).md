@@ -7,6 +7,8 @@
 **What is the maximum limit for adding students to lists?**|There is no maximum limit.
 **Do meetings have limited time periods?**|Meetings do not have limited time periods.
 **Can I add images and videos in the summary?**|Yes, you can.
+**Can students modify contents for other students/supervisors?**|No, they can only modify their own content.
+
 
 
 
