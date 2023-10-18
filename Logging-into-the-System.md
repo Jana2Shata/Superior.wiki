@@ -12,9 +12,9 @@ As a new user of the **Superior** website, you will have to log into your accoun
 
 1. Go to the **Login** page.
 2. Enter your **username** in the specified field. This is the same username in your **Umm Al-Qura** account.
-3. Enter your **password** in the specified field. This is the same paasword in your **Umm Al-Qura** account.
+3. Enter your **password** in the specified field. This is the same password in your **Umm Al-Qura** account.
 4. Click **enter**.
-5. Now you have full access to yor account.
+5. Now you have full access to your account.
 
 > Having troubles logging in? See our [**Troublesgooting Guide**](Troublesgooting-Guide) page.
 
