@@ -20,6 +20,10 @@ In the Personal Pages section, you are able to create and manage a personal page
 4. Delete inappropriate content by accessing and reviewing other people's pages.
 5. Click **Save** to save your changes.
 
+> Having troubles working with personal Pages? See our [**Troublesgooting Guide**](Troublesgooting-Guide) page.
+
+
+
 
 
 
