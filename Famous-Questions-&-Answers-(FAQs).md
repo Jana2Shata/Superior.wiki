@@ -15,6 +15,11 @@ Here is no maximum limit.
 ## Can I add images and videos in the summary? 
 Yes, you can.
 
+## Can students modify contents for other students/supervisors?
+ No, they can only modify their own content.
+
+
+
 
 
 
