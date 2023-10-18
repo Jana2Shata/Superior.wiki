@@ -1,8 +1,10 @@
 
 
-|'Questions'|'Answers'|
+|’Questions’|’Answers’|
+
+
 ---|---
-**Do I have to be a student in Umm-Al-Qura university in order to log in?**|'Yes'.
+**Do I have to be a student in Umm-Al-Qura university in order to log in?**|Yes.
 
 **Can I create more than one account?**|No, you cannot.
 **What is the maximum limit for adding students to lists?**|There is no maximum limit.
