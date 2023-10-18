@@ -6,7 +6,7 @@
       1. #### [Communicating by Chat](Communicating-by-Chat) 
       1. #### [Working with Personal Pages](Working-with-Personal-Pages) 
    2. ### *Supervisors' Services:*
-      1. #### [Working with Lists](Working-with-Lists) 
+      1. #### [Working with Students Lists](Working-with-Students-Lists) 
       1. #### [Creating Forms](Creating-Forms) 
       1. #### [Managing Meetings](Managing-Meetings) 
    3. ### *Students' Services:*
