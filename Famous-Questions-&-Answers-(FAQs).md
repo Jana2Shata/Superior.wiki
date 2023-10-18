@@ -10,6 +10,7 @@
 **Can students modify contents for other students/supervisors?**|No, they can only modify their own content.
 **Do published contents have to be academic only?**|Yes.
 **Where do I get the approval sheet?**|You can get it from Deanship of Admission and Registration.
+**Can I send a form to students and supervisors?**|No,only for students.
 
 
 
