@@ -1,5 +1,5 @@
 ---
-As a new user of the **Superior** website, you will have to log into your account. This page will give you directions on how to do this.
+As a user of the **Superior** website, you will have to log into your account. This page will give you directions on how to do this.
 
 > Not what you are looking for? See the full [**Table of Contents**](Contents-at-a-Glance).
 
@@ -16,7 +16,7 @@ As a new user of the **Superior** website, you will have to log into your accoun
 4. Click **enter**.
 5. Now you have full access to your account.
 
-> Having troubles logging in? See our [**Troublesgooting Guide**](Troublesgooting-Guide) page.
+> Having troubles logging in? See our [**Troubleshooting Guide**](Troubleshooting-Guide) page.
 
 
 ## Example:
