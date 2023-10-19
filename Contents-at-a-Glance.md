@@ -18,7 +18,7 @@
 | &emsp;&emsp; 2. [**Registering in a Form**](Registering-in-a-Form) | 11 |
 | **Support and Assistance:** | - |
 | &emsp;&emsp; 1. [**Frequency Asked Questions**](Frequency-Asked-Questions) | 12 |
-| &emsp;&emsp; 2. [**Troublesgooting Guide**](Troublesgooting-Guide) | 13 | 
+| &emsp;&emsp; 2. [**Troubleshooting Guide**](Troubleshooting-Guide) | 13 | 
 | **Advanced: Knowledge:** | - | 
 | &emsp;&emsp;  1. [**Systems' Functions**](Systems'-Functions) | 14 |
    
