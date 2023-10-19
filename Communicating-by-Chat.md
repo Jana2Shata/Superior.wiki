@@ -13,12 +13,12 @@
 
 1. Enter the **Communication** page.
 2. Open the **Chat** box.
-3. Choose the **recipient** you want to communicate with. This **recipient** could be a **student** or a **supervisors** from the **Superior Unit**.
+3. Choose the **recipient** you want to communicate with. This **recipient** could be a **student** or a **supervisor** from the **Superior Unit**.
 4. Write your message.
 5. Click **send** to send your message to the recipient .
 6. Wait for a response
 
-> Having troubles using the **Chat Box**? See our [**Common Problems**](Common-Problems) page.
+
 
 
 ## Example:
