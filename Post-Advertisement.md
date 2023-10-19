@@ -26,7 +26,7 @@ In the **Post Advertisement** section, you are able to create and post advertise
 
 
 ## Results:
-After you post your advertisement successfully, it will soon be seen by students.
+After you post your advertisement successfully, your students will be able to see it.
 
 
 ---
