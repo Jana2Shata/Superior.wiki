@@ -23,7 +23,7 @@ In the **Post Advertisement** section, you are able to create and post advertise
 
 ## Example: 
 <div align="center">
-   <img src="https://github.com/Jana2Shata/Superior/blob/main/PostAddExample.jpeg" width="600">
+   <img src="https://github.com/Jana2Shata/Superior/blob/main/PostAddExample.jpeg" width="700">
 </div>
 
 
