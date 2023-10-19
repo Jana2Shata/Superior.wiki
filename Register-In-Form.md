@@ -41,6 +41,7 @@ In the **Forms section**, you are able to register in a form to attend a course 
 
 
 ## Results:
+After completing the steps above, you successfully registered in a form.
 
 
 ---
