@@ -1,5 +1,5 @@
 
-In the Personal Pages section, you are able to create and manage a personal page to share posts and content, and view other people's pages and posts as well.
+In the **Personal Pages** section, you are able to create and manage a personal page to share posts and content, and view other people's pages and posts as well.
 
 > Not what you are looking for? See the full [**Table of Contents**](Contents-at-a-Glance).
 
@@ -13,12 +13,14 @@ In the Personal Pages section, you are able to create and manage a personal page
 
 1. Go to the **Personal** page.
 2. Choose one of these procedures:
-- Create page
-- Update page
-- View page
-3. post content after creating **Page**.
-4. Delete inappropriate content by accessing and reviewing other people's pages.
-5. Click **Save** to save your changes.
+   - Create page
+   - Update page
+3. Post your content in the page.
+4. Click **Save** to save your changes.
+5. Click **View pages** to see your and other people's pages.
+
+- ***Note:*** For **supervisors**, you are able to **Manage** other people's pages and **Delete** any *inapproriate* content if found.
+ 
 
 > Having troubles working with personal Pages? See our [**Troublesgooting Guide**](Troublesgooting-Guide) page.
 
@@ -29,7 +31,7 @@ In the Personal Pages section, you are able to create and manage a personal page
 </div>
 
 ## Results:
-Your pages will be created or updated, and displayed students pages on screen.
+Your pages will be created or updated, and all the pages will be displayed on screen.
 
 
 ---
