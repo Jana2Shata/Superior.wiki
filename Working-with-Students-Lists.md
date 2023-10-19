@@ -24,7 +24,7 @@
 7. Choose the list you want to view.
 
 
-> Having troubles working with lists? See our [**Troublesgooting Guide**](Troublesgooting-Guide) page.
+
 
 
 ## Example:
