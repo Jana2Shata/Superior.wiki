@@ -29,7 +29,7 @@
 
 ## Example:
 <div align= "center">
-<img src ="https://github.com/Jana2Shata/Superior/blob/main/InterfaceExample.jpeg" width = "700">
+<img src ="https://github.com/Jana2Shata/Superior/blob/main/Lists.png" width = "700">
 </div>
 
 
