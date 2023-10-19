@@ -11,7 +11,7 @@ In the **Personal Pages** section, you are able to create and manage a personal 
    <img src="https://github.com/Jana2Shata/Superior/blob/main/WhatsApp%20Image%202023-10-18%20at%206.58.10%20AM%20(1).jpeg" width="600">
 </div>
 
-1. Go to the **Personal** page.
+1. Go to the **Personal Pages** section.
 2. Choose one of these procedures:
    - Create page
    - Update page
@@ -22,7 +22,6 @@ In the **Personal Pages** section, you are able to create and manage a personal 
 - ***Note:*** For **supervisors**, you are able to **Manage** other people's pages and **Delete** any *inapproriate* content if found.
  
 
-> Having troubles working with personal Pages? See our [**Troublesgooting Guide**](Troublesgooting-Guide) page.
 
 
 ## Example:
