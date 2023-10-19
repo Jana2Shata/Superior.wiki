@@ -1,7 +1,7 @@
 ---
 In the **Manage meeting** section ,----. This page will give you directions on how to do this.
 
-Not what you are looking for? See the full [**table of contents**](What-can-you-find-here?).
+Not what you are looking for? See the full [**table of contents**](Contents-at-a-Glance).
 
 ## What do you need first?
 - An active account in **Umm Al-Qura University**.
