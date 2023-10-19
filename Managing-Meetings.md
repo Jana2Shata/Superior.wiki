@@ -1,7 +1,8 @@
 ---
-In the **Manage meeting** section ,----. This page will give you directions on how to do this.
+The **Superior Unit** system enables you to **Launch** and **Manage** online **Meetings** efficiently, as well as providing additional featuers, like **Notifying others about the meeting**, and **Creating a meeting summary**. This page will give you directions on how to do this.
 
-Not what you are looking for? See the full [**table of contents**](Contents-at-a-Glance).
+
+Not what you are looking for? See the full [**Table of contents**](Contents-at-a-Glance).
 
 ## What do you need first?
 - An active account in **Umm Al-Qura University**.
