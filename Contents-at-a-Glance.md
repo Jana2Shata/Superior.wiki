@@ -20,5 +20,5 @@
 | &emsp;&emsp; 1. [**Frequency Asked Questions**](Frequency-Asked-Questions) | 12 |
 | &emsp;&emsp; 2. [**Troubleshooting Guide**](Troubleshooting-Guide) | 13 | 
 | **Advanced: Knowledge:** | - | 
-| &emsp;&emsp;  1. [**Systems' Functions**](Systems'-Functions) | 14 |
+| &emsp;&emsp;  1. [**How The System Functions**](How-The-System-Functions) | 14 |
    
