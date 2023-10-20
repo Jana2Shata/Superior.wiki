@@ -37,8 +37,11 @@ You are able to **request** your supervisor **to provide a course** for other st
 <img src ="https://github.com/Jana2Shata/Superior/blob/main/Request%20a%20course%20example.png" width = "700">
 </div>
 
+
+
+-
 <div align= "center">
-<img src ="https://github.com/Jana2Shata/Superior/blob/main/Request%20a%20course%20example.png" width = "700">
+<img src ="https://github.com/Jana2Shata/Superior/blob/main/WhatsApp%20Image%202023-10-21%20at%202.19.59%20AM.jpeg" width = "700">
 </div>
 
 
