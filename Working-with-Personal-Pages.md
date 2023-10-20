@@ -29,6 +29,20 @@ In the **Personal Pages** section, you are able to create and manage a personal 
 <img src ="https://github.com/Jana2Shata/Superior/blob/main/WhatsApp%20Image%202023-10-18%20at%208.07.52%20AM%20(1).jpeg" width = "700">
 </div>
 
+<br>
+
+In a scenario that you want to create your personal page for the first time, and post your CV in it, here is what you will do:
+
+1. Go to the **Personal Pages** section.
+2. Click **Create page**.
+3. Click **Post content**.
+4. Uppload your CV.
+5. Click **Save**.
+6. Click **View Pages**.
+
+Now you can see the page you just created with your CV in it, and see other people's pages as well.
+
+
 ## Results:
 Your pages will be created or updated, and all the pages will be displayed on screen.
 
