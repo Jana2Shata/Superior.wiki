@@ -30,7 +30,7 @@ In the **Forms section**, you are able to register in a form to attend a course 
 
 ## Example:
 <div align="center">
-   <img src="https://github.com/Jana2Shata/Superior/blob/main/RegisterInFormExample.jpeg" width="700">
+   <img src="https://github.com/Jana2Shata/Superior/blob/main/WhatsApp%20Image%202023-10-21%20at%202.18.10%20AM.jpeg" width="700">
 </div>
 
 
