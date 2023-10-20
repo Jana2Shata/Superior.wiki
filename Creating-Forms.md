@@ -22,7 +22,7 @@ In the **Create Forms** page, you are able to create and send forms for students
 4. For **journey** forms, upload the **approval sheet**.
 5. Click **Send** to share this form with the students.
 
-> Having troubles creating a form? See our [**Troubleshooting Guide**](Troubleshooting-Guide).
+> Having troubles creating a form? See our [**Troubleshooting Guide**](2-i-can-not-upload-my-file).
 
 
 ## Example:
