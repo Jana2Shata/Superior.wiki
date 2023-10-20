@@ -17,7 +17,7 @@
 | &emsp;&emsp; 1. [**Request Providing a Course**](Request-Providing-a-Course) | 10 |
 | &emsp;&emsp; 2. [**Registering in a Form**](Registering-in-a-Form) | 11 |
 | **Support and Assistance:** | - |
-| &emsp;&emsp; 1. [**Frequency Asked Questions**](Frequency-Asked-Questions) | 12 |
+| &emsp;&emsp; 1. [**Frequency Asked Questions (FAQs)**](Frequency-Asked-Questions-(FAQs)) | 12 |
 | &emsp;&emsp; 2. [**Troubleshooting Guide**](Troubleshooting-Guide) | 13 | 
 | **Advanced: Knowledge:** | - | 
 | &emsp;&emsp;  1. [**How The System Functions**](How-The-System-Functions) | 14 |
