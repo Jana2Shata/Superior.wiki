@@ -3,6 +3,11 @@
 ## What is the Superior Unit System?
 The **Superior Unit System** is a website designed to assist **students** and **supervisors** at **Umm Al-Qura University**. It allows them to communicate with each other effectively, and provides a number of services such as: course registration, posting advertisements, and many more.
 
+## What can you do using the Superior Unit System?
+
+<div align= "center">
+<img src ="https://github.com/Jana2Shata/Superior/blob/main/Map.png" width = "700">
+</div>
 
 ## Here is a quick look on the systems' components and abilities:
 
@@ -16,4 +21,5 @@ Click on the video below to start watching.
 
 ## Let Us Get Started!
 
-This documentation contains everything you need to know about the **Superior** system and how to use it. Check the [**Contents**](Contents-at-a-Glance) page to help you **get started** or **find the information** you need. And if you have any additional question or suggestion, please [**Contact us**](mailto:my_mail@hotmail.com) on our mail.
+This documentation contains everything you need to know about the **Superior** system and how to use it. Check our [**Quick Start Guide**](Your-Quick-Start-Guide) to help you **get started** at once, or check the [**Contents**](Contents-at-a-Glance) page to **find all the information** you need. And if you have any additional question, suggestion, or comment, please [**Contact us**](mailto:s444003518@st.uqu.edu.sa) on our mail.
+
