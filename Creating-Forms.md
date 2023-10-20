@@ -5,7 +5,7 @@ In the **Create Forms** page, you are able to create and send forms for students
 
 ## What do you need first?
 - An active account in **Umm Al-Qura University**.
-- Logging into the system
+- Logging into the systemhttps://github.com/Jana2Shata/Superior/wiki/_new
 ## Steps:
 <div align="center">
    <img src="https://github.com/Jana2Shata/Superior/blob/main/Colorful%20Illustrative%20Summer%20Travel%20Infographic%20Poster.png" width="600">
@@ -22,7 +22,7 @@ In the **Create Forms** page, you are able to create and send forms for students
 4. For **journey** forms, upload the **approval sheet**.
 5. Click **Send** to share this form with the students.
 
-> Having troubles creating a form? See our [**Troubleshooting Guide**](2-i-can-not-upload-my-file).
+> Having troubles creating a form? See our [**Troubleshooting Guide**](I-can-not-upload-my-file).
 
 
 ## Example:
