@@ -32,6 +32,17 @@
 <img src ="https://github.com/Jana2Shata/Superior/blob/main/Lists.png" width = "700">
 </div>
 
+<br>
+
+In a scenario that you want to **create a new list** and add three stdents named: (*Sara Ashraf*, *Hadeel Mohammed*, and *Lama Hassan*), here is what you will do:
+1. Go to the **Students Lists** page.
+2. Click **Create New List**.
+3. From the list of students that appeared to you, type *Sara Ashraf* in the search bar.
+4. Select her name from the list.
+5. Click **Add Student**.
+6. Repeat the steps (3+4+5) for *Hadeel* and *Lama*.
+7. Click **Save and Submit**.
+8. Click **Show the Lists**, and select the list you just created.
 
 ## Results:
 Your list will be created or updated, and displayed to you on the screen.
