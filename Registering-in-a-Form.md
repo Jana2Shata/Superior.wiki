@@ -6,8 +6,7 @@ In the **Forms section**, you are able to register in a form to attend a course 
 ## What do you need first?
 - An active account in **Umm Al-Qura University**.
 - Logging into the system.
-- A certified certificate.
-- Sufficient experience.
+
 ## Steps:
 <div align="center">
    <img src="https://github.com/Jana2Shata/Superior/blob/main/RegisterInFormInfo.jpeg" width="600">
@@ -16,22 +15,18 @@ In the **Forms section**, you are able to register in a form to attend a course 
 1. Open **Create Form** page.
 2. Choose the type of the form.
 - **For journey form:**
-> 1. Download the approval sheet.
-> 2. Fill in the approval sheet.
-> 3. Upload the approval sheet.
-> 4. Fill in the journey form.
-> 5. Submit form.
+    1. Download the approval sheet.
+    2. Fill in the approval sheet.
+    3. Upload the approval sheet.
+    4. Fill in the journey form.
+    5. Submit form.
 
 - **For course form:**
-> 1. Fill in the course form.
-> 2. Submit form.
-- **You are able to send certificates for students who attend.**
+    1. Fill in the course form.
+    2. Submit form.
 
 
-
-
-
-> Having troubles logging in? See our [**Troublesgooting Guide**](Troublesgooting-Guide) page.
+> Having troubles logging in? See our [**Troubleshooting Guide**](Troubleshooting-Guide).
 
 
 ## Example:
