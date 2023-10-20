@@ -25,7 +25,7 @@ In the **Post Advertisement** section, you are able to create and post advertise
 
 ## Example: 
 <div align="center">
-   <img src="https://github.com/Jana2Shata/Superior/blob/main/PostAddExample.jpeg" width="700">
+   <img src="https://github.com/Jana2Shata/Superior/blob/main/WhatsApp%20Image%202023-10-21%20at%202.16.16%20AM.jpeg" width="700">
 </div>
 
 
