@@ -1,5 +1,5 @@
-## Access Specifications:
-The **Superior Unit** system has two types of users: **Supervisors** and **Students**. Each one has specific access to certain services and database contents (informations). These specifications are explained below:
+## 1- Access Specifications:
+The **Superior Unit** system has two types of users: **Supervisors** and **Students**. Each one has specific access to certain services. These specifications are explained below:
 
 | Service | Supervisors | Students |
 | :-- | :--: | :--: |
