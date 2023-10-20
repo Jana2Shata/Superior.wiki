@@ -29,7 +29,7 @@ You are able to **request** your supervisor **to provide a course** for other st
 5. Click Submit.
 
 
-> Having troubles working with lists? See our [**Troublesgooting Guide**](Troublesgooting-Guide) page.
+> Having troubles working with lists? See our [**Troubleshooting Guide**](Troubleshooting-Guide) page.
 
 
 ## Example:
