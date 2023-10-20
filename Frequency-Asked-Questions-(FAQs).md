@@ -1,6 +1,6 @@
 > [Back to **Contents** page](Contents-at-a-Glance)
 
-This page summarizes the most **frequently asked questions and answers** them. If you have any additional question or suggestion, please [**Contact Us**](mailto:my_mail@hotmail.com) on our mail.
+This page summarizes the most **frequently asked questions and answers** them. If you have any additional question or suggestion, please [**Contact Us**](mailto:s444003518@st.uqu.edu.sa) on our mail.
 
 <br>
 
