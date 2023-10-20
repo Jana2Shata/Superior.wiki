@@ -1,3 +1,5 @@
+> [Back to **Contents** page](Contents-at-a-Glance)
+
 For a better, in-depth understanding of the system, this page provides information about some of the underlying details about the system.
 
 ## 1- Access Specifications:
@@ -38,3 +40,6 @@ The graphs below explain the steps the system follows when recieving requests of
 <div align= "center">
 <img src ="https://github.com/Jana2Shata/Superior/blob/main/function%20list.png" width = "700">
 </div>
+
+---
+#### [Back to the Contents page](Contents-at-a-Glance)
