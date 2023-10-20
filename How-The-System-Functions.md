@@ -1,5 +1,9 @@
+For a better, in-depth understanding of the system, this page provides information about some of the underlying details about the system.
+
 ## 1- Access Specifications:
 The **Superior Unit** system has two types of users: **Supervisors** and **Students**. Each one has specific access to certain services. These specifications are explained below:
+
+<div align= "center">
 
 | Service | Supervisors | Students |
 | :-- | :--: | :--: |
@@ -16,5 +20,21 @@ The **Superior Unit** system has two types of users: **Supervisors** and **Stude
 | Requesting providing courses | | :heavy_check_mark: |
 | Registring in forms | | :heavy_check_mark: |
 
+</div>
 
+## 2- Process functions:
 
+The graphs below explain the steps the system follows when recieving requests of access from users: 
+
+1. ### Loging into the system:
+
+<div align= "center">
+<img src ="https://github.com/Jana2Shata/Superior/blob/main/function%20login.png" width = "700">
+</div>
+
+<br>
+
+2. ### Working with students' lists:
+<div align= "center">
+<img src ="https://github.com/Jana2Shata/Superior/blob/main/function%20list.png" width = "700">
+</div>
