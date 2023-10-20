@@ -26,7 +26,10 @@ The **Superior Unit** system enables you to **Launch** and **Manage** online **M
 <div align= "center">
 <img src ="https://github.com/Jana2Shata/Superior/blob/main/Screenshot%202023-10-20%20002800.png" width = "700">
 </div>
-
+<br>
+<div align= "center">
+<img src ="https://github.com/Jana2Shata/Superior/blob/main/meetinf%20example.png" width = "700">
+</div>
 
 ## Results:
 After you follow the steps, The meeting will be launched and managed efficiently, and its summary will be available to the students.
