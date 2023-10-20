@@ -16,7 +16,7 @@ As a user of the **Superior** website, you will have to log into your account. T
 4. Click **enter**.
 5. Now you have full access to your account.
 
-> Having troubles logging in? See our [**Troubleshooting Guide**](1.-I-can-not-log-into-my-account).
+> Having troubles logging in? See our [**Troubleshooting Guide**](1-I-can-not-log-into-my-account).
 
 
 ## Example:
