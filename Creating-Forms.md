@@ -8,7 +8,7 @@ In the **Create Forms** page, you are able to create and send forms for students
 - Logging into the systemhttps://github.com/Jana2Shata/Superior/wiki/_new
 ## Steps:
 <div align="center">
-   <img src="https://github.com/Jana2Shata/Superior/blob/main/Colorful%20Illustrative%20Summer%20Travel%20Infographic%20Poster.png" width="600">
+   <img src="https://github.com/Jana2Shata/Superior/blob/main/WhatsApp%20Image%202023-10-21%20at%202.09.18%20AM.jpeg" width="600">
 </div>
 
 1. Open **Create Forms** page.
