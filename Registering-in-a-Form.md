@@ -26,7 +26,6 @@ In the **Forms section**, you are able to register in a form to attend a course 
     2. Submit form.
 
 
-> Having troubles logging in? See our [**Troubleshooting Guide**](Troubleshooting-Guide).
 
 
 ## Example:
