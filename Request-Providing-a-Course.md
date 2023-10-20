@@ -37,6 +37,10 @@ You are able to **request** your supervisor **to provide a course** for other st
 <img src ="https://github.com/Jana2Shata/Superior/blob/main/Request%20a%20course%20example.png" width = "700">
 </div>
 
+<div align= "center">
+<img src ="https://github.com/Jana2Shata/Superior/blob/main/Request%20a%20course%20example.png" width = "700">
+</div>
+
 
 ## Results:
 Your request will be sent to your suoervisor, and you will receive the response on your e-mail within a short amount of time.
