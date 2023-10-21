@@ -7,7 +7,7 @@ In the **Post Advertisement** section, you are able to create and post advertise
 - An active account in **Umm Al-Qura University**.
 - Logging into the system.
 
-## steps:
+## Steps:
 <div align="center">
    <img src="https://github.com/Jana2Shata/Superior/blob/main/PostAddInfographic.jpeg" width="600">
 </div>
