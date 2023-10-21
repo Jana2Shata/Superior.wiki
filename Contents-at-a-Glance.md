@@ -2,7 +2,7 @@
 | Topic | Page Number |
 | --- | :---: |
 | [**What is the Superior Unit System?**](Superior) | 1 |
-| [**Your Quick Start Guide**](Your-Quick-Start-Guide) | 2 |
+| [**Your Quick Start Guide**](Quick-Start-Guide) | 2 |
 | **The Services Guide:** | - |
 | &emsp; 1. **General Services:** | - |
 | &emsp;&emsp; 1. [**Logging into the System**](Logging-into-the-System) | 3 |
