@@ -26,6 +26,13 @@ The Superior system is designed to make communication between students and their
 The system provides several services, starting with login:
 Logging in enables you to access the website and use its services using your Umm Al-Qura account.
 
+Also, we provide some
+**Form-related Services:** 
+
+This group includes a number of services, which are Request Providing a Course, Registering in a Form, Creating Forms, and Posting Advertisments. 
+
+Here, students are able to Request their Supervisors to Provide a Course for other students. Then the supervisor is able to Post an Advertisement about a course or journey, along with a Form for students to Register in and attend the event (course or journey).
+
 
 
 
