@@ -43,6 +43,11 @@ _
 Moreover, students and supervisors can easily communicate through chat, create personal pages, edit them, display them, and launch and schedule meetings.
 
 
+Also, the Superior system provides supervisors with useful tools such as lists. A list enables supervisors to organize students, and it can be updated whenever needed.
+
+
+
+
 
 
 
