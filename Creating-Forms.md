@@ -24,7 +24,6 @@ In the **Create Forms** page, you are able to create and send forms for students
 
 > Having troubles creating a form? See our [**Troubleshooting Guide**](Troubleshooting-Guide).
 
-
 ## Example:
 <div align= "center">
 <img src ="https://github.com/Jana2Shata/Superior/blob/main/WhatsApp%20Image%202023-10-21%20at%202.09.18%20AM.jpeg" width = "700">
