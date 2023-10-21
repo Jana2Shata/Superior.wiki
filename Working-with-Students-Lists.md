@@ -23,10 +23,6 @@
 6. Click **Show the Lists**.
 7. Choose the list you want to view.
 
-
-
-
-
 ## Example:
 <div align= "center">
 <img src ="https://github.com/Jana2Shata/Superior/blob/main/Lists.png" width = "700">
