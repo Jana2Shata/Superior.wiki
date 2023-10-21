@@ -5,7 +5,7 @@ In the **Create Forms** page, you are able to create and send forms for students
 
 ## What do you need first?
 - An active account in **Umm Al-Qura University**.
-- Logging into the systemhttps://github.com/Jana2Shata/Superior/wiki/_new
+- Logging into the system
 ## Steps:
 <div align="center">
    <img src="https://github.com/Jana2Shata/Superior/blob/main/WhatsApp%20Image%202023-10-21%20at%202.13.51%20AM.jpeg" width="600">
