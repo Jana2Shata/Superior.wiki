@@ -1,4 +1,3 @@
-> [Back to **Contents** page](Contents-at-a-Glance)
 
 When you are new to the **Superior Unit** system, you might have troubles using it. This pages contains the most common problems you might encounter, along with some tips to help you troublshoot.
 
