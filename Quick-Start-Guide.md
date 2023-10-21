@@ -25,8 +25,7 @@ The Superior system is designed to make communication between students and their
 ---
 The system provides several services, starting with login:
 
-Logging in includes accessing the program using your Um Al-Qura account, which allows you to access the services and utilize.
-
+Logging in enables you to access the website and use its services using your Umm Al-Qura account.
 
 
 
