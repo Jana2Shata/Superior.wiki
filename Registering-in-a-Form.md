@@ -25,18 +25,13 @@ In the **Forms section**, you are able to register in a form to attend a course 
     1. Fill in the course form.
     2. Submit form.
 
-
-
-
 ## Example:
 <div align="center">
    <img src="https://github.com/Jana2Shata/Superior/blob/main/WhatsApp%20Image%202023-10-21%20at%202.18.10%20AM.jpeg" width="700">
 </div>
 
-
 ## Results:
 After completing the steps above, you successfully registered in a form.
-
 
 ---
 #### [Back to the Contents page](Contents-at-a-Glance)
