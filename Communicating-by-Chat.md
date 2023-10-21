@@ -19,8 +19,6 @@
 6. Wait for a response
 
 
-
-
 ## Example:
 <div align= "center">
 <img src ="https://github.com/Jana2Shata/Superior/blob/main/Screenshot%202023-10-18%20013136.png" width = "700">
