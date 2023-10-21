@@ -35,8 +35,9 @@ This group includes a number of services, which are Request Providing a Course, 
 Here, students are able to Request their Supervisors to Provide a Course for other students. Then the supervisor is able to Post an Advertisement about a course or journey, along with a Form for students to Register in and attend the event (course or journey).
 
 <div align="center">
-   <img src="https://github.com/Jana2Shata/Superior/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-21%20153152.png" width="600">
+   <img src="https://github.com/Jana2Shata/Superior/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-21%20153629.png" width="600">
 </div>
+
 
 
 
