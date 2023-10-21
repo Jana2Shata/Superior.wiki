@@ -21,5 +21,5 @@ Click on the video below to start watching.
 
 ## Let Us Get Started!
 
-This documentation contains everything you need to know about the **Superior** system and how to use it. Check our [**Quick Start Guide**](Your-Quick-Start-Guide) to help you **get started** at once, or check the [**Contents**](Contents-at-a-Glance) page to **find all the information** you need. And if you have any additional question, suggestion, or comment, please [**Contact us**](mailto:s444003518@st.uqu.edu.sa) on our mail.
+This documentation contains everything you need to know about the **Superior** system and how to use it. Check our [**Quick Start Guide**](Your-Quick-Start-Guide) to help you **get started** at once, or check the [**Contents**](Contents-at-a-Glance) page to **find all the information** you need. And if you have any additional question, comment, or suggestion, please [**Contact us**](mailto:s444003518@st.uqu.edu.sa) on our mail.
 
