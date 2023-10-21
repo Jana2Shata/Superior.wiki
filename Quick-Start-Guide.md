@@ -9,9 +9,7 @@ The **Superior Unit System** is a website designed for the sake of **Supervisors
 
 <br>
 
-In this page, you will find everything you need to know before using the system. And if you like to have more details about any information provided here, check out our full [**Contents Page**](Contents-at-a-Glance).
-
-Now, let us get started!
+In this page, you will find everything you need to know before using the system. So, **let us get started!**
 
 ### First, where can you use the Superior System?
 The **Superior** website is very flexible and accessible. It can be used on ***mobile phones***, ***tablets***, or ***desktop***. 
@@ -41,30 +39,41 @@ The **Superior System** has clear, obvious, and comfortable-to-look-at interface
 </div>
 
 ---
-The system provides several services, starting with login:
-Logging in enables you to access the website and use its services using your Umm Al-Qura account.
 
-Also, we provide some
+### Third, what kind of services are there?
+The system provides several useful services, which are: 
+#### 1- Login:
 
-**Form-related Services:** 
+**Logging in** enables you to access the website using your **Umm Al-Qura** account, and use its services.
 
-This group includes a number of services, which are Request Providing a Course, Registering in a Form, Creating Forms, and Posting Advertisments. 
 
-Here, students are able to Request their Supervisors to Provide a Course for other students. Then the supervisor is able to Post an Advertisement about a course or journey, along with a Form for students to Register in and attend the event (course or journey).
+#### 2- Form-related Services: 
+
+This group of services includes: **Request Providing a Course**, **Creating Forms**, **Registering in a Form**, and **Posting Advertisments**. 
+
+Here, students are able to *Request* their Supervisors *to Provide a Course* for other students. Then, the supervisor is able to *Post an Advertisement* about a course or a journey, along with a *Form* for students to *Register in* and attend the event (the course or the journey).
+
+#### 3- Social Communication Services:
+
+The **Superior System** provides different types of communication channels, to serve different goals and purposes:
+
+<br>
 
 <div align="center">
    <img src="https://github.com/Jana2Shata/Superior/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-21%20153629.png" width="600">
 </div>
-_
+ 
+<br>
 
+Students and supervisors can use ***Chat*** for *quick and direct* communication, or ***Create Personal Pages***, edit and display them to everyone in unit, or launch and schedule ***Meetings*** for live interaction with others.
 
-Moreover, students and supervisors can easily communicate through chat, create personal pages, edit them, display them, and launch and schedule meetings.
+#### 4- Managing Lists:
 
+The Superior system provides supervisors with useful tools such as ***Lists***. A list enables supervisors to organize groups of students, and it can be updated whenever needed.
 
-Also, the Superior system provides supervisors with useful tools such as lists. A list enables supervisors to organize students, and it can be updated whenever needed.
+---
 
-
-
+**That is it!** Now you are ready to use the **Superior System** to aid you in your tasks! But if you like to have more details about any information provided here, check out our full [**Contents Page**](Contents-at-a-Glance). And for any questions, comments, or suggestions, please [**Contact us**](mailto:s444003518@st.uqu.edu.sa) on our mail.
 
 
 
