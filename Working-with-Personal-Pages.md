@@ -21,9 +21,6 @@ In the **Personal Pages** section, you are able to create and manage a personal 
 
 - ***Note:*** For **supervisors**, you are able to **Manage** other people's pages and **Delete** any *inapproriate* content if found.
  
-
-
-
 ## Example:
 <div align= "center">
 <img src ="https://github.com/Jana2Shata/Superior/blob/main/WhatsApp%20Image%202023-10-18%20at%208.07.52%20AM%20(1).jpeg" width = "700">
