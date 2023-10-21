@@ -37,6 +37,12 @@ Here, students are able to Request their Supervisors to Provide a Course for oth
 <div align="center">
    <img src="https://github.com/Jana2Shata/Superior/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-21%20153629.png" width="600">
 </div>
+_
+
+
+Moreover, students and supervisors can easily communicate through chat, create personal pages, edit them, display them, and launch and schedule meetings.
+
+
 
 
 
